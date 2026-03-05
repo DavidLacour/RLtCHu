@@ -1,0 +1,172 @@
+{
+  "timestamp": "20260305_190338",
+  "scores": {
+    "1": 0,
+    "2": 0
+  },
+  "player_label": "MLP AI",
+  "player_id": 2,
+  "total_turns": 1,
+  "events": [
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "init",
+      "names": {
+        "1": "You",
+        "2": "MLP AI"
+      }
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "info",
+      "message": "MLP AI will play first."
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "initial_tickets_offered",
+      "tickets": [
+        "La Chaux-de-Fonds - Z\u00fcrich (8)",
+        "Lausanne - Interlaken (7)",
+        "Lugano - {Allemagne (12), Autriche (13), France (14), Italie (2)}",
+        "Saint-Gall - Brusio (9)",
+        "Z\u00fcrich - Vaduz (6)"
+      ]
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "state",
+      "car_count": 40,
+      "card_count": 4,
+      "ticket_count": 0,
+      "route_count": 0,
+      "cards": {
+        "GREEN": 1,
+        "VIOLET": 1,
+        "ORANGE": 1,
+        "BLACK": 1
+      },
+      "tickets": []
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "choose_initial_tickets",
+      "kept": [
+        "La Chaux-de-Fonds - Z\u00fcrich (8)",
+        "Lausanne - Interlaken (7)",
+        "Z\u00fcrich - Vaduz (6)"
+      ],
+      "count": 3
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "info",
+      "message": "You kept 5 ticket(s)."
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "info",
+      "message": "MLP AI kept 3 ticket(s)."
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "state",
+      "car_count": 40,
+      "card_count": 4,
+      "ticket_count": 3,
+      "route_count": 0,
+      "cards": {
+        "GREEN": 1,
+        "VIOLET": 1,
+        "ORANGE": 1,
+        "BLACK": 1
+      },
+      "tickets": [
+        "La Chaux-de-Fonds - Z\u00fcrich (8)",
+        "Lausanne - Interlaken (7)",
+        "Z\u00fcrich - Vaduz (6)"
+      ]
+    },
+    {
+      "turn": 0,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "info",
+      "message": "It's MLP AI's turn."
+    },
+    {
+      "turn": 1,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "next_turn",
+      "action": "CLAIM_ROUTE"
+    },
+    {
+      "turn": 1,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "claimed_route",
+      "route": "Berne-Fribourg",
+      "length": 1,
+      "color": "ORANGE"
+    },
+    {
+      "turn": 1,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "initial_claim_cards",
+      "cards": {
+        "ORANGE": 1
+      }
+    },
+    {
+      "turn": 1,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "info",
+      "message": "MLP AI claimed Berne - Fribourg using 1 card(s)."
+    },
+    {
+      "turn": 1,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "state",
+      "car_count": 39,
+      "card_count": 3,
+      "ticket_count": 3,
+      "route_count": 1,
+      "cards": {
+        "GREEN": 1,
+        "VIOLET": 1,
+        "BLACK": 1
+      },
+      "tickets": [
+        "La Chaux-de-Fonds - Z\u00fcrich (8)",
+        "Lausanne - Interlaken (7)",
+        "Z\u00fcrich - Vaduz (6)"
+      ]
+    },
+    {
+      "turn": 1,
+      "player": "MLP AI",
+      "player_id": 2,
+      "event": "info",
+      "message": "It's You's turn."
+    }
+  ]
+}

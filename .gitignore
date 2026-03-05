@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Cache & logs
+cache/
+wandb/
+*.log
+.coverage
+.pytest_cache/
+
+# Models (tracked via LFS)
+# models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VLM caches
+*.safetensors
+*.bin
